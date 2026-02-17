@@ -82,3 +82,13 @@ Through this project, I applied:
 - Structured testing process
 - Team collaboration within SDLC
 
+
+---
+
+
+## Screens
+![](https://github.com/hayaabdulllaahh/Infinite-Loops-of-Fun/raw/main/NumberGuessing1.png)
+![](https://github.com/hayaabdulllaahh/Infinite-Loops-of-Fun/raw/main/NumberGuessing2.png)
+![](https://github.com/hayaabdulllaahh/Infinite-Loops-of-Fun/raw/main/NumberGuessing3.png)
+![](https://github.com/hayaabdulllaahh/Infinite-Loops-of-Fun/raw/main/NumberGuessing4.png)
+
